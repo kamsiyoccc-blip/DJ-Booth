@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJ Bussy Pee — Afrobeats, Nigerian Sounds & High Energy Experiences</title>
+  <meta name="description" content="Official website of DJ Bussy Pee. The premium Afrobeats and Nigerian sounds DJ bringing high-energy experiences to weddings, clubs, festivals, and private events.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Sticky Nav Bar -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#home" class="logo">
+        <span class="logo-text">DJ BUSSY PEE</span>
+        <span class="logo-crown">👑</span>
+      </a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">Meet DJ</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#mixes" class="nav-link">Mixes</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#booking" class="nav-link nav-btn-mobile">Book Now</a>
+      </nav>
+      
+      <div class="header-actions">
+        <a href="#booking" class="nav-btn-desktop btn-glow">Book Now</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SPA Core Wrapper for continuous music playback -->
+  <main class="main-content">
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-section active">
+      <div class="hero-bg-overlay"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span> Live & Direct from Chicago
+          </div>
+          <h1 class="hero-title">Creating Memories.<br><span class="text-gold">Playing Vibes.</span></h1>
+          <p class="hero-subtitle">Afrobeats • Nigerian Sounds • High Energy Experiences</p>
+          <div class="hero-ctas">
+            <a href="#booking" class="btn btn-primary btn-glow-active">Book DJ Bussy Pee</a>
+            <a href="#mixes" class="btn btn-secondary"><i data-lucide="play-circle"></i> Watch Live Sets</a>
+            <a href="tel:7734872839" class="btn btn-tertiary"><i data-lucide="phone"></i> Call Now</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Event Countdown Sub-section inside Hero -->
+      <div class="countdown-bar">
+        <div class="countdown-container">
+          <div class="countdown-label">
+            <i data-lucide="calendar"></i>
+            <div>
+              <span class="countdown-tag">NEXT GIG COUNTDOWN</span>
+              <span class="countdown-event-name">Afrobeats Summer Fest 2026</span>
+            </div>
+          </div>
+          <div class="countdown-timer" id="countdownTimer">
+            <div class="timer-unit"><span id="days">00</span><span class="unit-label">d</span></div>
+            <div class="timer-unit"><span id="hours">00</span><span class="unit-label">h</span></div>
+            <div class="timer-unit"><span id="minutes">00</span><span class="unit-label">m</span></div>
+            <div class="timer-unit"><span id="seconds">00</span><span class="unit-label">s</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="section-container">
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <div class="about-img-frame">
+              <div class="about-img-glow"></div>
+              <img src="assets/dj_profile.png" alt="DJ Bussy Pee Performing Live" class="about-img" onerror="this.src='https://images.unsplash.com/photo-1571266028243-e4733b0f0bb1?q=80&w=600&auto=format&fit=crop'">
+            </div>
+            <div class="sound-card-floating">
+              <i data-lucide="music" class="gold-icon pulse"></i>
+              <div>
+                <h4>Signature Sounds</h4>
+                <p>Naija Hits • Amapiano • Afro-House</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-info">
+            <span class="section-tag">THE MAN BEHIND THE DECKS</span>
+            <h2 class="section-title">Meet <span class="text-gold">DJ Bussy Pee</span></h2>
+            <p class="about-bio">
+              When it comes to bringing the authentic essence of African nightlife and Nigerian party culture to any stage, **DJ Bussy Pee** is in a league of his own. Known for his flawless transitions, electrifying energy, and innate ability to read the room, he specializes in turning celebrations into lifelong memories.
+            </p>
+            <p class="about-bio">
+              Whether blending raw Afrobeats rhythms, deep Amapiano baselines, or timeless Nigerian classics, DJ Bussy Pee curates custom high-energy soundscapes tailored specifically to your crowd. He is dedicated to celebrating culture, uniting people through music, and keeping dance floors packed until the lights come up.
+            </p>
+            
+            <h3 class="about-subheading">Guaranteed Vibe Controller For:</h3>
+            <div class="venues-grid">
+              <div class="venue-item"><i data-lucide="check-circle-2"></i> Weddings</div>
+              <div class="venue-item"><i data-lucide="check-circle-2"></i> Private Parties</div>
+              <div class="venue-item"><i data-lucide="check-circle-2"></i> Birthdays</div>
+              <div class="venue-item"><i data-lucide="check-circle-2"></i> Clubs & Lounges</div>
+              <div class="venue-item"><i data-lucide="check-circle-2"></i> Cultural Events</div>
+              <div class="venue-item"><i data-lucide="check-circle-2"></i> Graduations</div>
+            </div>
+            
+            <a href="#booking" class="btn btn-primary btn-glow mt-8">Secure Your Date</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">WHAT WE OFFER</span>
+          <h2 class="section-title">Premium <span class="text-gold">DJ Services</span></h2>
+          <p class="section-subtitle">Tailored musical solutions built to elevate your event and keep the crowd moving.</p>
+        </div>
+        
+        <div class="services-grid">
+          <!-- Card 1: Weddings -->
+          <div class="service-card">
+            <div class="service-card-glow"></div>
+            <div class="service-icon-wrapper">
+              <i data-lucide="heart" class="service-icon"></i>
+            </div>
+            <h3>Luxury Weddings</h3>
+            <p>From grand entrances to the final dance. We blend high-energy Afrobeats, traditional wedding classics, and romantic melodies to celebrate your union with cultural prestige and pure joy.</p>
+            <ul class="service-features">
+              <li><i data-lucide="music-4"></i> Custom Entrance Mixes</li>
+              <li><i data-lucide="mic"></i> Professional Sound & MC</li>
+              <li><i data-lucide="sparkles"></i> Elite Lighting Setup</li>
+            </ul>
+            <a href="#booking" class="btn btn-card-action">Book Now <i data-lucide="arrow-right"></i></a>
+          </div>
+
+          <!-- Card 2: Nigerian/African Events -->
+          <div class="service-card highlight">
+            <div class="service-card-glow"></div>
+            <div class="service-icon-wrapper">
+              <i data-lucide="globe-2" class="service-icon text-gold"></i>
+            </div>
+            <div class="badge-featured">Popular</div>
+            <h3>Nigerian & African Events</h3>
+            <p>Authentic cultural celebrations demand authentic sounds. We deliver pure, uncut Nigerian hits, Amapiano, Fuji, Highlife, and Afro-house with authentic energy and native understanding.</p>
+            <ul class="service-features">
+              <li><i data-lucide="music-4"></i> Pure Afrobeats Selection</li>
+              <li><i data-lucide="zap"></i> Ultimate Crowd Hype</li>
+              <li><i data-lucide="users"></i> Traditional Event Protocols</li>
+            </ul>
+            <a href="#booking" class="btn btn-primary btn-glow">Book Now <i data-lucide="arrow-right"></i></a>
+          </div>
+
+          <!-- Card 3: Clubs & Lounges -->
+          <div class="service-card">
+            <div class="service-card-glow"></div>
+            <div class="service-icon-wrapper">
+              <i data-lucide="flame" class="service-icon"></i>
+            </div>
+            <h3>Clubs, Festivals & Lounges</h3>
+            <p>Bring the heavy bass and electric nightlife atmosphere to your venue. Seamless continuous mixing, peak energy sets, and unmatched crowd engagement to drive bar sales and keep them dancing.</p>
+            <ul class="service-features">
+              <li><i data-lucide="music-4"></i> Flawless Live Transition Mixing</li>
+              <li><i data-lucide="disc"></i> Club-Grade Audio Support</li>
+              <li><i data-lucide="party-popper"></i> High-Impact Vibe Control</li>
+            </ul>
+            <a href="#booking" class="btn btn-card-action">Book Now <i data-lucide="arrow-right"></i></a>
+          </div>
+
+          <!-- Card 4: Private Parties & Graduations -->
+          <div class="service-card">
+            <div class="service-card-glow"></div>
+            <div class="service-icon-wrapper">
+              <i data-lucide="cake" class="service-icon"></i>
+            </div>
+            <h3>Birthdays, Graduations & Parties</h3>
+            <p>Make your personal milestone unforgettable. High-octane sound systems, customizable playlist choices, and standard professional hosting to make sure your guests enjoy every single second.</p>
+            <ul class="service-features">
+              <li><i data-lucide="music-4"></i> Curated Generational Hits</li>
+              <li><i data-lucide="sliders"></i> Portable Audio Equipment</li>
+              <li><i data-lucide="smile"></i> Highly Interactive Setup</li>
+            </ul>
+            <a href="#booking" class="btn btn-card-action">Book Now <i data-lucide="arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mixes & Music Player Section -->
+    <section id="mixes" class="mixes-section">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">LISTEN & VIBE</span>
+          <h2 class="section-title">The <span class="text-gold">Vibe Player</span></h2>
+          <p class="section-subtitle">Press play and experience the high-energy blends of DJ Bussy Pee instantly.</p>
+        </div>
+        
+        <div class="player-wrapper">
+          <div class="player-glow"></div>
+          
+          <div class="player-grid">
+            <!-- Left Side: Interactive Disk & Soundwave -->
+            <div class="player-viz-column">
+              <div class="turntable-disk" id="turntableDisk">
+                <div class="disk-center"></div>
+                <div class="vinyl-groove-1"></div>
+                <div class="vinyl-groove-2"></div>
+                <div class="vinyl-groove-3"></div>
+                <div class="vinyl-logo">
+                  <span>DJ BUSSY PEE</span>
+                </div>
+              </div>
+              
+              <!-- Soundwave CSS Bar Visualizer -->
+              <div class="soundwave-container" id="soundwaveContainer">
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+              </div>
+            </div>
+
+            <!-- Right Side: Audio Controls & Playlist -->
+            <div class="player-control-column">
+              <div class="current-track-info">
+                <span class="now-playing-tag"><i data-lucide="radio" class="pulse"></i> NOW STREAMING MIX</span>
+                <h3 class="track-title" id="trackTitle">Afrobeats Heat Vol. 1 (Live Promo Set)</h3>
+                <p class="track-artist">DJ Bussy Pee</p>
+              </div>
+
+              <!-- HTML5 Audio Element (Pre-loaded with high quality copyright-free synth loops for demo) -->
+              <audio id="audioElement" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" preload="auto"></audio>
+
+              <!-- Controls -->
+              <div class="player-controls">
+                <button class="ctrl-btn" id="prevBtn" title="Previous Track"><i data-lucide="skip-back"></i></button>
+                <button class="ctrl-btn play-btn" id="playBtn" title="Play"><i data-lucide="play" id="playIcon"></i></button>
+                <button class="ctrl-btn" id="nextBtn" title="Next Track"><i data-lucide="skip-forward"></i></button>
+              </div>
+
+              <!-- Time Slider -->
+              <div class="playback-bar">
+                <span class="time-elapsed" id="timeElapsed">00:00</span>
+                <div class="slider-container">
+                  <input type="range" id="progressSlider" min="0" max="100" value="0" class="custom-slider">
+                  <div class="slider-fill" id="sliderFill"></div>
+                </div>
+                <span class="time-total" id="timeTotal">00:00</span>
+              </div>
+
+              <!-- Volume Control -->
+              <div class="volume-container">
+                <i data-lucide="volume-2" class="vol-icon" id="volumeIcon"></i>
+                <div class="slider-container vol-slider-container">
+                  <input type="range" id="volumeSlider" min="0" max="100" value="80" class="custom-slider">
+                  <div class="slider-fill" id="volumeFill" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <!-- Playlist items -->
+              <div class="playlist-container">
+                <h4 class="playlist-header">Select Mix Sessions</h4>
+                <div class="playlist-items">
+                  <div class="playlist-item active" data-index="0" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+                    <div class="play-state-indicator"><i data-lucide="volume-2"></i></div>
+                    <div class="track-meta">
+                      <span class="track-name">Afrobeats Heat Vol. 1 (Live Set)</span>
+                      <span class="track-duration">06:12</span>
+                    </div>
+                  </div>
+                  <div class="playlist-item" data-index="1" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3">
+                    <div class="play-state-indicator"><i data-lucide="play"></i></div>
+                    <div class="track-meta">
+                      <span class="track-name">Lagos Nightlife & Amapiano Vibe</span>
+                      <span class="track-duration">07:05</span>
+                    </div>
+                  </div>
+                  <div class="playlist-item" data-index="2" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3">
+                    <div class="play-state-indicator"><i data-lucide="play"></i></div>
+                    <div class="track-meta">
+                      <span class="track-name">Traditional Naija Wedding Jams</span>
+                      <span class="track-duration">05:02</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">SNAP SHOTS & CLIPS</span>
+          <h2 class="section-title">The <span class="text-gold">Vibe Gallery</span></h2>
+          <p class="section-subtitle">Visual highlights of packed dance floors, elite club setups, and pure celebratory moments.</p>
+        </div>
+
+        <div class="gallery-filter-bar">
+          <button class="filter-btn active" data-filter="all">All Photos</button>
+          <button class="filter-btn" data-filter="events">Event Action</button>
+          <button class="filter-btn" data-filter="setup">DJ Setup</button>
+          <button class="filter-btn" data-filter="crowd">Crowd Energy</button>
+        </div>
+
+        <!-- Masonry Grid -->
+        <div class="gallery-masonry" id="galleryGrid">
+          
+          <div class="gallery-item" data-category="setup">
+            <div class="gallery-inner">
+              <img src="assets/gallery_setup1.png" alt="DJ Bussy Pee Gold Controller Setup" onerror="this.src='https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop'">
+              <div class="gallery-overlay">
+                <i data-lucide="zoom-in" class="zoom-icon"></i>
+                <div class="gallery-details">
+                  <span class="gal-cat">DJ Setup</span>
+                  <h4>Luxury Golden Mixer Deck</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="events">
+            <div class="gallery-inner">
+              <img src="assets/gallery_event1.png" alt="Luxury Nigerian Wedding Celebration" onerror="this.src='https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600&auto=format&fit=crop'">
+              <div class="gallery-overlay">
+                <i data-lucide="zoom-in" class="zoom-icon"></i>
+                <div class="gallery-details">
+                  <span class="gal-cat">Event Action</span>
+                  <h4>Luxury Traditional Wedding</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="crowd">
+            <div class="gallery-inner">
+              <img src="assets/gallery_crowd1.png" alt="Packed Club Dancefloor" onerror="this.src='https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop'">
+              <div class="gallery-overlay">
+                <i data-lucide="zoom-in" class="zoom-icon"></i>
+                <div class="gallery-details">
+                  <span class="gal-cat">Crowd Energy</span>
+                  <h4>High-Octane Club Night</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="setup">
+            <div class="gallery-inner">
+              <img src="assets/gallery_setup2.png" alt="Professional Studio Monitoring Headphones" onerror="this.src='https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop'">
+              <div class="gallery-overlay">
+                <i data-lucide="zoom-in" class="zoom-icon"></i>
+                <div class="gallery-details">
+                  <span class="gal-cat">DJ Setup</span>
+                  <h4>Gold-Plated Headphones</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="events">
+            <div class="gallery-inner">
+              <img src="assets/gallery_event2.png" alt="Outdoor Music Festival Performance" onerror="this.src='https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=600&auto=format&fit=crop'">
+              <div class="gallery-overlay">
+                <i data-lucide="zoom-in" class="zoom-icon"></i>
+                <div class="gallery-details">
+                  <span class="gal-cat">Event Action</span>
+                  <h4>Afrobeats Fest Performance</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="crowd">
+            <div class="gallery-inner">
+              <img src="assets/gallery_crowd2.png" alt="Concert Audience Hands in the Air" onerror="this.src='https://images.unsplash.com/photo-1472653431158-6364773b2a56?q=80&w=600&auto=format&fit=crop'">
+              <div class="gallery-overlay">
+                <i data-lucide="zoom-in" class="zoom-icon"></i>
+                <div class="gallery-details">
+                  <span class="gal-cat">Crowd Energy</span>
+                  <h4>Nightlife Festival Crowd</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">REAL REVIEWS</span>
+          <h2 class="section-title">Verified <span class="text-gold">Crowd Vibes</span></h2>
+          <p class="section-subtitle">What hosts and organizers have to say after booking DJ Bussy Pee.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Card 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-glow"></div>
+            <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+            <p class="testimonial-text">
+              “DJ Bussy Pee brought incredible energy to our traditional Nigerian wedding! He worked with us to coordinate all cultural entrance protocols perfectly and kept both the youth and elders dancing all night long. True professional!”
+            </p>
+            <div class="reviewer-info">
+              <div class="reviewer-avatar">TO</div>
+              <div>
+                <h4 class="reviewer-name">Tunde & Olabisi</h4>
+                <span class="reviewer-meta">Wedding Couple • Chicago</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="testimonial-card highlight">
+            <div class="testimonial-glow"></div>
+            <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+            <p class="testimonial-text">
+              “The vibes were absolutely nonstop all night! We hired him for our club’s Afrobeats takeover event and he turned the venue upside down. The transition between Naija jams and South African Amapiano was flawless. 10/10 recommendation!”
+            </p>
+            <div class="reviewer-info">
+              <div class="reviewer-avatar text-gold">KM</div>
+              <div>
+                <h4 class="reviewer-name">Kingsley M.</h4>
+                <span class="reviewer-meta">Lounge Director • Velvet Club</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-glow"></div>
+            <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+            <p class="testimonial-text">
+              “Best Afrobeats DJ experience we've ever had. He performed at my daughter's graduation and private family party. The setup was spectacular, volume was well managed, and his crowd interaction made everyone feel like VIPs.”
+            </p>
+            <div class="reviewer-info">
+              <div class="reviewer-avatar">RS</div>
+              <div>
+                <h4 class="reviewer-name">Rita S.</h4>
+                <span class="reviewer-meta">Private Birthday & Graduation Host</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Page / Form Section -->
+    <section id="booking" class="booking-section">
+      <div class="section-container">
+        <div class="booking-grid">
+          <!-- Left side booking contacts -->
+          <div class="booking-contact-info">
+            <span class="section-tag">GET ON THE CALENDAR</span>
+            <h2 class="section-title">Book <span class="text-gold">DJ Bussy Pee</span></h2>
+            <p class="booking-intro">
+              Let's create unforgettable memories together. Send us details about your event to check calendar availability, lock in your date, and customize your musical package.
+            </p>
+
+            <div class="contact-methods">
+              <a href="tel:7734872839" class="contact-card btn-glow">
+                <i data-lucide="phone-call" class="contact-card-icon"></i>
+                <div class="contact-card-content">
+                  <span>CALL OR TEXT ANYTIME</span>
+                  <h4>773-487-2839</h4>
+                </div>
+              </a>
+
+              <div class="contact-card">
+                <i data-lucide="map-pin" class="contact-card-icon"></i>
+                <div class="contact-card-content">
+                  <span>PRIMARY REGION</span>
+                  <h4>Chicago, Illinois & Surrounding Areas</h4>
+                  <p class="text-muted">Available for national & international travel bookings</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links integration prominent -->
+            <div class="social-integration">
+              <span class="social-title">FOLLOW THE VIBE DIRECTLY</span>
+              <p class="text-muted">Catch live session clips, event flyers, and music updates:</p>
+              <div class="social-buttons">
+                <a href="https://instagram.com/djbussypee" target="_blank" class="social-btn instagram" aria-label="Instagram">
+                  <i data-lucide="instagram"></i> <span>@djbussypee</span>
+                </a>
+                <a href="https://facebook.com/djbussypee" target="_blank" class="social-btn facebook" aria-label="Facebook">
+                  <i data-lucide="facebook"></i> <span>DJ Bussy Pee</span>
+                </a>
+                <a href="https://youtube.com" target="_blank" class="social-btn youtube" aria-label="YouTube">
+                  <i data-lucide="youtube"></i> <span>YouTube Mixes</span>
+                </a>
+                <a href="https://tiktok.com" target="_blank" class="social-btn tiktok" aria-label="TikTok">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+                  <span>TikTok Clips</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right side Booking Form -->
+          <div class="booking-form-wrapper">
+            <div class="booking-form-glow"></div>
+            <form class="booking-form" id="bookingForm" novalidate>
+              <h3 class="form-title"><i data-lucide="sliders-horizontal" class="text-gold"></i> Vibe Consultation Request</h3>
+              
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="fullName">Your Full Name*</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="user" class="input-icon"></i>
+                    <input type="text" id="fullName" placeholder="e.g. Kolawole Davies" required>
+                  </div>
+                  <span class="error-msg" id="fullNameError">Name is required</span>
+                </div>
+                
+                <div class="form-group">
+                  <label for="email">Email Address*</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="mail" class="input-icon"></i>
+                    <input type="email" id="email" placeholder="e.g. name@example.com" required>
+                  </div>
+                  <span class="error-msg" id="emailError">Enter a valid email</span>
+                </div>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="phone">Phone Number*</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="phone" class="input-icon"></i>
+                    <input type="tel" id="phone" placeholder="e.g. 773-555-0199" required>
+                  </div>
+                  <span class="error-msg" id="phoneError">Phone number is required</span>
+                </div>
+                
+                <div class="form-group">
+                  <label for="eventType">Event Type*</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="star" class="input-icon"></i>
+                    <select id="eventType" required>
+                      <option value="" disabled selected>Select an Event Category</option>
+                      <option value="wedding">Luxury Wedding Celebration</option>
+                      <option value="nigerian-african">Nigerian / African Cultural Event</option>
+                      <option value="club-lounge">Club / Lounge Performance</option>
+                      <option value="birthday">Birthday Party</option>
+                      <option value="graduation">Graduation Party</option>
+                      <option value="private-corporate">Private Event / Corporate Party</option>
+                    </select>
+                  </div>
+                  <span class="error-msg" id="eventTypeError">Select an event type</span>
+                </div>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="eventDate">Preferred Event Date*</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="calendar" class="input-icon"></i>
+                    <input type="date" id="eventDate" required>
+                  </div>
+                  <span class="error-msg" id="eventDateError">Select a future date</span>
+                </div>
+                
+                <div class="form-group">
+                  <label for="eventLocation">Event Location / City*</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="map-pin" class="input-icon"></i>
+                    <input type="text" id="eventLocation" placeholder="e.g. Chicago, IL" required>
+                  </div>
+                  <span class="error-msg" id="eventLocationError">Location is required</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Event Vision & Special Sound Requests</label>
+                <div class="input-wrapper align-start">
+                  <i data-lucide="message-square" class="input-icon textarea-icon"></i>
+                  <textarea id="message" rows="4" placeholder="Tell us details! (Expected guest count, timing, traditional requirements, musical preferences...)"></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit btn-glow">
+                Submit Request <i data-lucide="send"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global Custom Lightbox Modal for Gallery Images -->
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous Image">&#10094;</button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next Image">&#10095;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="Lightbox Zoom View">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- Booking Success Animated Popup Modal -->
+  <div class="success-modal-backdrop" id="successModalBackdrop" aria-hidden="true">
+    <div class="success-modal">
+      <div class="success-icon-container">
+        <i data-lucide="check-circle" class="success-check-icon"></i>
+      </div>
+      <h2>Request Received!</h2>
+      <p>Thank you for reaching out. **DJ Bussy Pee** will review your event details and get back to you within 24 hours to lock in your date!</p>
+      <div class="success-modal-action">
+        <button class="btn btn-primary" id="closeSuccessBtn">Let's Vibe!</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Bottom Quick Call Action for Mobile Users -->
+  <div class="mobile-sticky-action">
+    <a href="tel:7734872839" class="mobile-call-btn btn-glow-active">
+      <i data-lucide="phone-call" class="pulse"></i> CALL DJ BUSSY PEE NOW: 773-487-2839
+    </a>
+  </div>
+
+  <!-- Floating Sticky Action Button (Scroll to book) -->
+  <div class="floating-book-action" id="floatingBookBtn">
+    <a href="#booking" class="floating-btn btn-glow-active" aria-label="Book DJ Bussy Pee">
+      <i data-lucide="calendar-plus"></i> <span class="floating-txt">Book Now</span>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-branding">
+        <span class="footer-logo">DJ BUSSY PEE 👑</span>
+        <p class="footer-tagline">“PLAYING VIBES. CREATING MEMORIES.”</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">Meet DJ</a>
+        <a href="#services">Services</a>
+        <a href="#mixes">Mixes & Player</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking">Booking Form</a>
+      </div>
+      <div class="footer-copyright">
+        <p>&copy; 2026 DJ Bussy Pee. All rights reserved. Designed with pure Afrobeats energy.</p>
+        <p class="phone-display"><i data-lucide="phone" class="inline-icon"></i> Hotline: <a href="tel:7734872839" class="text-gold">773-487-2839</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App Core JavaScript Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
